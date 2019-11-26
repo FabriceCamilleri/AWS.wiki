@@ -8,6 +8,7 @@ In AWS
 * create one EC2 instance in the private subnet with a security group allowing all ICMP and SSH connection
 * assign one public IP address to the Jump Box
 * assign one public IP address to the NAT
+* disable source/destination checking on the NAT server.
 * Connect to the Jumb Box
 * From the Jump box, connect to the FI (we may need to upload the key.pem via FTP, hence installing a FTP server on the Jump Box)
 * From the FI do the PING
