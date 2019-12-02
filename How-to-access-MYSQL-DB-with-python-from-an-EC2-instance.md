@@ -34,12 +34,11 @@ Steps:
 - install pymsql: sudo pip install pymsql
 - launch python: python
 - run the following code
-db = pymysql.connect("mydb.cjxuubokfqli.us-east-1.rds.amazonaws.com","admin","admin1234","thedatabase" )
-cursorObject= db.cursor()
-sqlQuery= "CREATE TABLE Employee(id int, LastName varchar(32), FirstName varchar(32), DepartmentCode int)"
-cursorObject.execute(sqlQuery)
-sqlQuery= "show tables"
-cursorObject.execute(sqlQuery)
-rows= cursorObject.fetchall()
-print(rows)
+`db = pymysql.connect("mydb.cjxuubokfqli.us-east-1.rds.amazonaws.com","admin","admin1234","thedatabase" )`
+`cursorObject= db.cursor()`
+`sqlQuery= "show tables"`
+`cursorObject.execute(sqlQuery)`
+`rows= cursorObject.fetchall()`
+`print(rows)`
 
+![image](https://user-images.githubusercontent.com/58220818/69988410-e529c980-1541-11ea-842a-6aa2a7984c74.png)
