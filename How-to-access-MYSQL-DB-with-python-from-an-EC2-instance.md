@@ -13,8 +13,8 @@ Steps:
 - With a new security group
 
 **3/ create a Role in IAM**
-- for EC2 instance
-- given as policy AmazonRDSFullAccess 
+- AWS service role for EC2 instance as trusted entity
+- given as permission the policy AmazonRDSFullAccess 
 
 **4/ create an EC2 instance**
 - in the VPC / public subnet created in step 1
