@@ -43,4 +43,3 @@ cursorObject.execute(sqlQuery)
 rows= cursorObject.fetchall()
 print(rows)
 
-![image](https://user-images.githubusercontent.com/58220818/69987151-22408c80-153f-11ea-9c33-71e851aa7ac5.png)
