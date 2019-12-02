@@ -23,6 +23,8 @@ Steps:
 - with an public IP
 
 5/ Setting up the security groups
+- security group of the RDS instance: TCP port 3306 (done per default)
+- security group of the EC2 instance: SSH port 22
 
 6/ On the EC2 instance
 - log in on the instance with SSH
