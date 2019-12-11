@@ -12,3 +12,4 @@
  `export PATH=~/anaconda3/bin:$PATH `
 - create new conda environment `conda create -n nameofyourenv python=3.6`
 - `conda install nb_conda`
+- install git: sudo apt-get install git    git clone https://github.com/leodsti/AWS_Tutorials.git
