@@ -46,3 +46,6 @@
 - Install scipy 1.0.0: pip3 install scipy==1.0.0
 - + a lot of other install to come back to the version as in requirements.txt here: https://github.com/leodsti/AWS_Tutorials/blob/master/MNIST/requirements.txt
 - Run the python code python3 keras_flask.py
+
+
+![image](https://user-images.githubusercontent.com/58220818/70660742-2d906800-1c63-11ea-804b-93dcbbc239f8.png)
