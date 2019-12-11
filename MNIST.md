@@ -14,7 +14,7 @@
 - On Jupyter webpage > New > Terminal
   - Create new conda environment `conda create -n nameofyourenv python=3.6`
   - `conda install nb_conda`
-  - `conda init `
+  - `conda init ` always restart the shell after this
   - activate the new environment `conda activate nameofyourenv `
   - `conda install ipykernel`
   - `ipython kernel install --user --name=nameyouwanttodisplay`
