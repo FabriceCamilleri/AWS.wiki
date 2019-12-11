@@ -13,7 +13,7 @@ Configure the EC2 instance:
 - get the last update for ubuntu `sudo apt-get update`
 - check the version of python and pip: `python --version`   `pip --version`  `python3 --version`   `pip3 --version`
 - install python3: `sudo apt install python3.7`
-- install pip3: `sudo apt install python3-pip`
+- install pip3: `sudo apt-get install python3-pip`
 - install jupyter: `pip3 install jupyter`
 - launch Jupyter in the background (not in the current session) and allow any IP address to connect to the notebook: `nohup sudo jupyter notebook --allow-root --ip 0.0.0.0 --port 8888$`
 
