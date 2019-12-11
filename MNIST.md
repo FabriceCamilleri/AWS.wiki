@@ -34,5 +34,15 @@
 - Copy index.html and static folder from Leo to Apache `sudo cp ~/AWS_Tutorials/MNIST/index.html /var/www/html/index.html`
 - (or move using mv command)
 - Index page available in the browser just typing the IP address of the machine
+- Update index.html with the IP@ of the Back End (once it is set up)
 
 ## Back End machine
+- Ubuntu EC2 machine, with security group allowing SSH and TCP 5000 port
+- Install the last updates, pip3
+- Install keras: pip3 install keras
+- Install tensorflow: pip3 install --upgrade tensorflow
+- Install pip3 install -U flask-cors
+- Uninstall scipy: pip3 uninstall scipy
+- Install scipy 1.0.0: pip3 install scipy==1.0.0
+- + a lot of other install to come back to the version as in requirements.txt here: https://github.com/leodsti/AWS_Tutorials/blob/master/MNIST/requirements.txt
+- Run the python code python3 keras_flask.py
