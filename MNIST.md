@@ -32,6 +32,7 @@
   - install git: `sudo apt-get install git`    
   - clone: `git clone https://github.com/leodsti/AWS_Tutorials.git`
 - Copy index.html from Leo to Apache `sudo cp ~/AWS_Tutorials/MNIST/index.html /var/www/html/index.html`
+- (or move using mv command)
 - Index page available in the browser just typing the IP address of the machine
 
 ## Back End machine
