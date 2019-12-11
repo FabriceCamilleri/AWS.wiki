@@ -18,8 +18,15 @@ Configure the EC2 instance:
 - launch Jupyter in the background (not in the current session) and allow any IP address to connect to the notebook: `nohup sudo jupyter notebook --allow-root --ip 0.0.0.0 --port 8888&`
 
 Python envionments
-- With pew: pip3 install pew
+- With pew: 
+  - pip3 install pew
+  - pew new fabenv
+  - pew ls
+  - pew workon fabenv
+  - exit
 - With conda: 
+  - wget https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh
+  - sudo bash Anaconda3-2019.03-Linux-x86_64.sh
 
 
 
