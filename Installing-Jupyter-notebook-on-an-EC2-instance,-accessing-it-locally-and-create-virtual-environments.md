@@ -1,10 +1,10 @@
-### Not finalised ## 
+
 
 **Goal:**
 
 - Install Jupyter notebook on an EC2 instance and access it from any computer. 
 - Create python dev environment using conda and pew
-- Link those environments to Jupyter
+- Link those environments to Jupyter with ipykernel
 
 ### Create EC2 instance with Ubuntu
 Connect to the EC2 instance
