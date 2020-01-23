@@ -2,7 +2,7 @@ In AWS
 * Create one VPC with one IGW
 * Create 2 subnets
 ** one public subnet, with a route table forwarding all non local address to the IGW
-** one private subnet, with a route table forwarding all non local address to the NAT
+** one private subnet, with a route table forwarding all non local address to the NAT. This will be done after the NAT is created in the following steps
 * create one EC2 instance in the public subnet containing a NAT image with a security group allowing all ICMP connections
 * create one EC2 instance  in the public subnet with a security group allowing all ICMP connections
 * create one EC2 instance in the private subnet with a security group allowing all ICMP and SSH connection
