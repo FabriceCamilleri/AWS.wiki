@@ -22,15 +22,24 @@ or use winscp
 ### Python virtual environments
 - With pew: 
   - `pip3 install pew`
-  - `pew new fabenv`
-  - `pew ls`
+  - `pew new fabenv` to create an environment
+  - `pew rm myenv` to remove an environment
+  - `pew ls`to list existing environments
   - `pew workon fabenv`
-  - to check what has been installed with pip on an environment: `pip3 freeze`  (to store it in a file: `pip3 freeze > myEnv.txt` )
+  - `exit` to leave the virtual environment
 
-  - `exit`
+- Using pip to list, save and install an environment packages
+  - `pip3 freeze` to list all packages installed in an environment
+  - `pip3 freeze > myenv.txt` to save the list in a txt file
+  - `pip3 install -r myenv.txt` to install all the packages listed in a txt file
+
 - With conda: 
   - `wget https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh`
   - `sudo bash Anaconda3-2019.03-Linux-x86_64.sh`
+  - `conda create -n myenv2.7 python=2.7` to create an environment using a specific python version
+  - `conda activate myenv2.7` to activate a environment
+
+- Pew is lighter than conda. Conda allows using a specific python version.
 
 ### Linking python virtual environments to Jupyter
 This can be done using ipykernel.
