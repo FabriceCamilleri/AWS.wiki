@@ -19,6 +19,9 @@ or use winscp
 - install jupyter: `pip3 install jupyter`
 - launch Jupyter in the background (not in the current session) and allow any IP address to connect to the notebook: `nohup sudo jupyter notebook --allow-root --ip 0.0.0.0 --port 8888&`
 
+Note: can also be done with ssh tunneling
+`ssh -i "C:\Users\ddalt\Desktop\DSTI\AWS\FabriceKP.pem" -L 8000:localhost:8888 ubuntu@ec2-34-229-63-109.compute-1.amazonaws.com``
+
 ### Python virtual environments
 - With pew: 
   - `pip3 install pew`
@@ -48,9 +51,7 @@ This can be done using ipykernel.
 
 
 
-Others:
-to use ssh tunneling:
-`use ssh tunneling!!!  ssh -i "C:\Users\ddalt\Desktop\DSTI\AWS\FabriceKP.pem" -L 8000:localhost:8888 ubuntu@ec2-34-229-63-109.compute-1.amazonaws.com`
+
 
 
 
