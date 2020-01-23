@@ -19,17 +19,22 @@ or use winscp
 - install jupyter: `pip3 install jupyter`
 - launch Jupyter in the background (not in the current session) and allow any IP address to connect to the notebook: `nohup sudo jupyter notebook --allow-root --ip 0.0.0.0 --port 8888&`
 
-### Python envionments
+### Python virtual environments
 - With pew: 
   - pip3 install pew
   - pew new fabenv
   - pew ls
   - pew workon fabenv
+  - to check what has been installed with pip on an environment: pip3 freeze
   - exit
 - With conda: 
   - wget https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh
   - sudo bash Anaconda3-2019.03-Linux-x86_64.sh
 
+### Linking python virtual environments to Jupyter
+This can be done using ipykernel.
+- to install it: `pip3 install ipykernel`
+- to configure it when being on a virtual environment: `python3 -m ipykernel install --user --name=NameThatWillAppearInJupyter`. 
 
 
 
