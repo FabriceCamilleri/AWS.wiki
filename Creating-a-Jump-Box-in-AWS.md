@@ -1,3 +1,6 @@
+![JumpBox](https://user-images.githubusercontent.com/58220818/72978603-0e930300-3dd7-11ea-9a73-c337112b1aee.png)
+
+
 In AWS
 * Create one VPC with one IGW
 * Create 2 subnets
