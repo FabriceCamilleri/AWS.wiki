@@ -21,15 +21,16 @@ or use winscp
 
 ### Python virtual environments
 - With pew: 
-  - pip3 install pew
-  - pew new fabenv
-  - pew ls
-  - pew workon fabenv
-  - to check what has been installed with pip on an environment: pip3 freeze
-  - exit
+  - `pip3 install pew`
+  - `pew new fabenv`
+  - `pew ls`
+  - `pew workon fabenv`
+  - to check what has been installed with pip on an environment: `pip3 freeze`  (to store it in a file: `pip3 freeze > myEnv.txt` )
+
+  - `exit`
 - With conda: 
-  - wget https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh
-  - sudo bash Anaconda3-2019.03-Linux-x86_64.sh
+  - `wget https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh`
+  - `sudo bash Anaconda3-2019.03-Linux-x86_64.sh`
 
 ### Linking python virtual environments to Jupyter
 This can be done using ipykernel.
